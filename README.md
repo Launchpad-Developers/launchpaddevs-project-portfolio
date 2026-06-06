@@ -4,7 +4,7 @@
 
 # Launchpad Developers - Project Portfolio
 
-Founded by **William Smith** in 2017, **Launchpad Developers** is a boutique software consultancy delivering scalable .NET, Azure, and cross-platform mobile solutions. Our team partners with startups, enterprises, and mission-driven organizations to bring ideas to life — quickly and with impact.
+Founded by William Smith in 2017, Launchpad Developers helps organizations design, build, and modernize business-critical software systems. Specializing in .NET, Azure, cloud platforms, and cross-platform applications with MAUI, Launchpad focuses on delivering durable solutions that improve operations, reliability, and business outcomes.
 
 📫 Visit [launchpaddevs.com](https://launchpaddevs.com) or reach out at **william@launchpaddevs.com**
 
