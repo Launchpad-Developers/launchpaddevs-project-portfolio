@@ -44,39 +44,39 @@ The December 18, 2026 RC4 implementation report records **863 application and sh
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="./screenshots/dashboard.png"><img src="./screenshots/dashboard.png" alt="Business overview with inventory status, financial metrics, and attention alerts" width="280"/></a><br/>
+      <a href="./screenshots/business-overview.png"><img src="./screenshots/business-overview.png" alt="Business overview with inventory status, financial metrics, and attention alerts" width="280"/></a><br/>
       <strong>Dashboard</strong>
     </td>
     <td align="center" width="33%">
-      <a href="./screenshots/inventory.png"><img src="./screenshots/inventory.png" alt="Inventory grid with the listing editor open" width="280"/></a><br/>
+      <a href="./screenshots/inventory-listing-editor.png"><img src="./screenshots/inventory-listing-editor.png" alt="Inventory grid with the listing editor open" width="280"/></a><br/>
       <strong>Inventory</strong>
     </td>
     <td align="center" width="33%">
-      <a href="./screenshots/import-review.png"><img src="./screenshots/import-review.png" alt="Spreadsheet import preview with validation results and row-level outcomes" width="280"/></a><br/>
+      <a href="./screenshots/import-wizard-review.png"><img src="./screenshots/import-wizard-review.png" alt="Spreadsheet import preview with validation results and row-level outcomes" width="280"/></a><br/>
       <strong>Import Review</strong>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <a href="./screenshots/estimated-fees.png"><img src="./screenshots/estimated-fees.png" alt="Editable fee assumptions in Profiles and Policies" width="280"/></a><br/>
+      <a href="./screenshots/estimated-fee-assumptions.png"><img src="./screenshots/estimated-fee-assumptions.png" alt="Editable fee assumptions in Profiles and Policies" width="280"/></a><br/>
       <strong>Estimated Fees</strong>
     </td>
     <td align="center" width="33%">
-      <a href="./screenshots/product-profiles.png"><img src="./screenshots/product-profiles.png" alt="Product defaults, listing templates, and generated description preview" width="280"/></a><br/>
+      <a href="./screenshots/product-profile-defaults.png"><img src="./screenshots/product-profile-defaults.png" alt="Product defaults, listing templates, and generated description preview" width="280"/></a><br/>
       <strong>Product Profiles</strong>
     </td>
     <td align="center" width="33%">
-      <a href="./screenshots/in-app-help.png"><img src="./screenshots/in-app-help.png" alt="Searchable local documentation and listing workflow guidance" width="280"/></a><br/>
+      <a href="./screenshots/in-app-documentation.png"><img src="./screenshots/in-app-documentation.png" alt="Searchable local documentation and listing workflow guidance" width="280"/></a><br/>
       <strong>In-App Help</strong>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <a href="./screenshots/settings.png"><img src="./screenshots/settings.png" alt="Connection status and environment and publishing settings" width="280"/></a><br/>
+      <a href="./screenshots/ebay-connection-settings.png"><img src="./screenshots/ebay-connection-settings.png" alt="Connection status and environment and publishing settings" width="280"/></a><br/>
       <strong>Settings</strong>
     </td>
     <td align="center" width="33%">
-      <a href="./screenshots/activity.png"><img src="./screenshots/activity.png" alt="Activity log with validation results and unpublished offer events" width="280"/></a><br/>
+      <a href="./screenshots/activity-log.png"><img src="./screenshots/activity-log.png" alt="Activity log with validation results and unpublished offer events" width="280"/></a><br/>
       <strong>Activity</strong>
     </td>
     <td width="33%"></td>
