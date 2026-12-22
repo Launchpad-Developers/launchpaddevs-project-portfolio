@@ -10,7 +10,7 @@ Founded by William Smith in 2017, Launchpad Developers helps organizations desig
 
 ---
 
-This repository showcases selected client projects delivered by Launchpad Developers Inc, a boutique software consulting firm specializing in full-stack, cloud-integrated web and mobile applications.
+This repository showcases selected client projects and software tools delivered by Launchpad Developers Inc, a boutique software consulting firm specializing in full-stack, cloud-integrated web and mobile applications.
 
 Each folder contains a detailed case study highlighting architecture, key features, and my engineering contributions — spanning industries such as healthcare, logistics, nonprofit, retail, and event management.
 
@@ -20,7 +20,9 @@ Each folder contains a detailed case study highlighting architecture, key featur
 
 ## 📂 Featured Enterprise & Platform Projects
 
+- [`agentic-software-foundry`](./agentic-software-foundry) – Technology-agnostic, agent-assisted software delivery workflow with human review and approval from requirements through QA
 - [`chronoforge`](./chronoforge) – Multi-tenant SaaS platform for time tracking, billing, reporting, and operational team management
+- [`ebay-listings-manager`](./ebay-listings-manager) – Windows inventory and eBay listing manager with spreadsheet import, fee-aware pricing, and guarded publishing
 - [`jpi-express-web`](./jpi-express-web) – Azure-hosted operational platform supporting authentication, compliance, and enterprise workflows
 - [`jpi-express-mobile`](./jpi-express-mobile) – Utility field operations and compliance mobile platform
 - [`participant-mobile`](./participant-mobile) – Clinical trials and participant tracking platform
