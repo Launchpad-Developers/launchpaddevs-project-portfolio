@@ -44,41 +44,46 @@ The December 18, 2026 RC4 implementation report records **863 application and sh
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="./screenshots/dashboard.png" alt="Dashboard showing inventory, sales, and listing allowance estimates" width="280"/><br/>
+      <a href="./screenshots/dashboard.png"><img src="./screenshots/dashboard.png" alt="Business overview with inventory status, financial metrics, and attention alerts" width="280"/></a><br/>
       <strong>Dashboard</strong>
     </td>
     <td align="center" width="33%">
-      <img src="./screenshots/inventory.png" alt="Inventory workspace with the listing editor open" width="280"/><br/>
+      <a href="./screenshots/inventory.png"><img src="./screenshots/inventory.png" alt="Inventory grid with the listing editor open" width="280"/></a><br/>
       <strong>Inventory</strong>
     </td>
     <td align="center" width="33%">
-      <img src="./screenshots/import-review.png" alt="Spreadsheet import preview showing proposed changes and a SKU conflict" width="280"/><br/>
+      <a href="./screenshots/import-review.png"><img src="./screenshots/import-review.png" alt="Spreadsheet import preview with validation results and row-level outcomes" width="280"/></a><br/>
       <strong>Import Review</strong>
     </td>
   </tr>
   <tr>
-    <td align="center">
-      <img src="./screenshots/pricing-and-offers.png" alt="Pricing editor comparing Buy It Now, minimum offer, and auto-accept outcomes" width="280"/><br/>
-      <strong>Pricing &amp; Offers</strong>
+    <td align="center" width="33%">
+      <a href="./screenshots/estimated-fees.png"><img src="./screenshots/estimated-fees.png" alt="Editable fee assumptions in Profiles and Policies" width="280"/></a><br/>
+      <strong>Estimated Fees</strong>
     </td>
-    <td align="center">
-      <img src="./screenshots/listing-fee-review.png" alt="Pre-publication review showing zero-fee, expected-fee, and unknown-fee offers" width="280"/><br/>
-      <strong>Listing Fee Review</strong>
+    <td align="center" width="33%">
+      <a href="./screenshots/product-profiles.png"><img src="./screenshots/product-profiles.png" alt="Product defaults, listing templates, and generated description preview" width="280"/></a><br/>
+      <strong>Product Profiles</strong>
     </td>
-    <td align="center">
-      <img src="./screenshots/profiles-and-policies.png" alt="Profiles and Policies workspace for listing defaults and eBay business policies" width="280"/><br/>
-      <strong>Profiles &amp; Policies</strong>
+    <td align="center" width="33%">
+      <a href="./screenshots/in-app-help.png"><img src="./screenshots/in-app-help.png" alt="Searchable local documentation and listing workflow guidance" width="280"/></a><br/>
+      <strong>In-App Help</strong>
     </td>
   </tr>
   <tr>
-    <td align="center" colspan="3">
-      <img src="./screenshots/settings.png" alt="Settings showing eBay connection status and publishing controls" width="280"/><br/>
+    <td align="center" width="33%">
+      <a href="./screenshots/settings.png"><img src="./screenshots/settings.png" alt="Connection status and environment and publishing settings" width="280"/></a><br/>
       <strong>Settings</strong>
     </td>
+    <td align="center" width="33%">
+      <a href="./screenshots/activity.png"><img src="./screenshots/activity.png" alt="Activity log with validation results and unpublished offer events" width="280"/></a><br/>
+      <strong>Activity</strong>
+    </td>
+    <td width="33%"></td>
   </tr>
 </table>
 
-> See the [screenshots folder](./screenshots/) for full-resolution images.
+> Select a screenshot to open it at full resolution, or see the [screenshots folder](./screenshots/).
 
 ## 🔐 Notes
 
